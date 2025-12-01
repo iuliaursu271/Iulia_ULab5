@@ -1,0 +1,22 @@
+﻿@model Iulia_ULab5.Models.RiskPredictionViewModel
+
+<h2>Risk Prediction</h2>
+
+<form asp-action="Index" method="post">
+    <div>ss
+        <label>Inspection Type</label>
+        <input asp-for="InspectionType" />
+    </div>
+    <div>
+        <label>Violation Description</label>
+        <textarea asp-for="ViolationDescription"></textarea>
+    </div>
+    <button type="submit">Predict</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model?.PredictedRisk))
+{
+    <div>
+        <strong>Predicted risk:</strong> @Model.PredictedRisk
+    </div>
+}

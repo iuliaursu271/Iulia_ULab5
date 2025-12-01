@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RiskClassificationWebAPI/RiskClassificationWebAPI.csproj" />
+  <Project Path="Iulia_ULab5.csproj" />
+</Solution>
